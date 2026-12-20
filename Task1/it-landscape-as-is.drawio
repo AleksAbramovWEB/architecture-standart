@@ -1,0 +1,301 @@
+<mxfile host="drawio-plugin" compressed="false" modified="2026-12-20T09:09:54.078Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36" version="22.1.22" etag="oaxaT0lzwfljVNF4yLe7" type="embed">
+  <diagram name="ИТ-ландшафт" id="standard-as-is-landscape">
+    <mxGraphModel dx="1024" dy="1528" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1939" pageHeight="1310" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bank" value="БАНК «СТАНДАРТ»    /    ТЕКУЩЕЕ СОСТОЯНИЕ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontColor=#1D54C0;fontSize=15;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="48" y="22" width="670" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Карта ИТ-ландшафта" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontColor=#112D52;fontSize=35;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="46" y="50" width="960" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EBF3FF;strokeColor=#83ABE1;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1010" y="36" width="23" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="Использование системы" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontColor=#48607D;fontSize=16;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1044" y="31" width="416" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF3D9;strokeColor=#D6A261;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1010" y="72" width="23" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" value="Ручной расчёт или обмен по почте" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontColor=#48607D;fontSize=16;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1044" y="67" width="386" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="d5" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E2F6F1;strokeColor=#70B9AD;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1480" y="36" width="23" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="d6" value="Разработка и сопровождение" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontColor=#48607D;fontSize=16;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1514" y="31" width="336" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="empty-symbol" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontColor=#748DA7;fontSize=19;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1482" y="67" width="32" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="empty-explanation" value="Использование системы не описано" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontColor=#48607D;fontSize=16;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1514" y="67" width="378" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="org" value="Подразделение&lt;br&gt;или команда" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#112D52;strokeColor=none;strokeWidth=1;fontColor=#FFFFFF;fontSize=21;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="48" y="126" width="306" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="sales" value="Продажи и маркетинг" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1D54C0;strokeColor=none;strokeWidth=1;fontColor=#FFFFFF;fontSize=21;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="356" y="126" width="766" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ops" value="Поддержка операционных процессов" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#106465;strokeColor=none;strokeWidth=1;fontColor=#FFFFFF;fontSize=21;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="1124" y="126" width="766" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="cap-1" value="Продажи в сети&lt;br&gt;отделений" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#284875;strokeColor=none;strokeWidth=1;fontColor=#FFFFFF;fontSize=18;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="356" y="180" width="254" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="cap-2" value="Продажи через&lt;br&gt;кол-центр" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#284875;strokeColor=none;strokeWidth=1;fontColor=#FFFFFF;fontSize=18;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="612" y="180" width="254" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="cap-3" value="Digital-оповещения&lt;br&gt;клиентов" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#284875;strokeColor=none;strokeWidth=1;fontColor=#FFFFFF;fontSize=18;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="868" y="180" width="254" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="cap-4" value="Обслуживание&lt;br&gt;депозитных&lt;br&gt;процессов" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#23535D;strokeColor=none;strokeWidth=1;fontColor=#FFFFFF;fontSize=18;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="1124" y="180" width="254" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="cap-5" value="Обслуживание&lt;br&gt;кредитных&lt;br&gt;процессов" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#23535D;strokeColor=none;strokeWidth=1;fontColor=#FFFFFF;fontSize=18;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="1380" y="180" width="254" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="cap-6" value="Управление&lt;br&gt;договорами" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#23535D;strokeColor=none;strokeWidth=1;fontColor=#FFFFFF;fontSize=18;fontFamily=Arial;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="1636" y="180" width="254" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="d7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D7E1EC;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="48" y="258" width="1843" height="863" as="geometry" />
+        </mxCell>
+        <mxCell id="branches" value="&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Сеть отделений&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #48607D;&quot;&gt;Фронт-офис · 500 сотрудников&lt;br&gt;50 отделений&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF0F7;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="48" y="259" width="307" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="branches-1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="356" y="259" width="255" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="branches-1-app" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;АБС&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Оформление депозита&lt;br&gt;при личном визите&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EBF3FF;strokeColor=none;strokeWidth=1;fontColor=#174B98;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="branches-1" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="branches-2" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="612" y="259" width="255" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="branches-3" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="868" y="259" width="255" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="branches-4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1124" y="259" width="255" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="branches-4-manual" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Электронная почта&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Запрос ставки и ответ&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF3D9;strokeColor=none;strokeWidth=1;fontColor=#934906;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="branches-4" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="63" as="geometry" />
+        </mxCell>
+        <mxCell id="branches-4-app" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;АБС&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Открытие депозита&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EBF3FF;strokeColor=none;strokeWidth=1;fontColor=#174B98;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="branches-4" vertex="1">
+          <mxGeometry x="6" y="73" width="243" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="branches-5" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1380" y="259" width="255" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="branches-6" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1636" y="259" width="255" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="branches-6-app" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;АБС&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Загрузка подписанных&lt;br&gt;клиентом документов&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EBF3FF;strokeColor=none;strokeWidth=1;fontColor=#174B98;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="branches-6" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="deposits" value="&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Бэк-офис депозитов&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #48607D;&quot;&gt;50 менеджеров&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF0F7;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="48" y="403" width="307" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="deposits-1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="356" y="403" width="255" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="deposits-1-manual" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Электронная почта&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Ответ отделению&lt;br&gt;с согласованной ставкой&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF3D9;strokeColor=none;strokeWidth=1;fontColor=#934906;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="deposits-1" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="deposits-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="612" y="403" width="255" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="deposits-2-app" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;АБС&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Обработка обращения&lt;br&gt;из кол-центра&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EBF3FF;strokeColor=none;strokeWidth=1;fontColor=#174B98;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="deposits-2" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="deposits-3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="868" y="403" width="255" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="deposits-3-app" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;АБС&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;СМС со ставкой по итогам&lt;br&gt;обращения в кол-центр&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EBF3FF;strokeColor=none;strokeWidth=1;fontColor=#174B98;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="deposits-3" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="deposits-4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1124" y="403" width="255" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="deposits-4-manual" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Excel и почта&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Получение ставок,&lt;br&gt;расчёт особых условий&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF3D9;strokeColor=none;strokeWidth=1;fontColor=#934906;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="deposits-4" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="77" as="geometry" />
+        </mxCell>
+        <mxCell id="deposits-4-app" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;АБС&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Фиксация ставки&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EBF3FF;strokeColor=none;strokeWidth=1;fontColor=#174B98;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="deposits-4" vertex="1">
+          <mxGeometry x="6" y="87" width="243" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="deposits-5" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1380" y="403" width="255" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="deposits-6" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1636" y="403" width="255" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="loans" value="&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Бэк-офис кредитов&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #48607D;&quot;&gt;50 менеджеров&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF0F7;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="48" y="547" width="307" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="loans-1" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="356" y="547" width="255" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="loans-2" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="612" y="547" width="255" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="loans-3" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="868" y="547" width="255" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="loans-4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1124" y="547" width="255" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="loans-4-manual" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Excel и почта&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Ежедневный расчёт ставок&lt;br&gt;и передача файла&lt;br&gt;в бэк-офис депозитов&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF3D9;strokeColor=none;strokeWidth=1;fontColor=#934906;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="loans-4" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="103" as="geometry" />
+        </mxCell>
+        <mxCell id="loans-5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1380" y="547" width="255" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="loans-5-app" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;АБС&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Оценка риска по клиенту&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EBF3FF;strokeColor=none;strokeWidth=1;fontColor=#174B98;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="loans-5" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="loans-5-manual" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Электронная почта&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Передача оценки риска&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF3D9;strokeColor=none;strokeWidth=1;fontColor=#934906;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="loans-5" vertex="1">
+          <mxGeometry x="6" y="59" width="243" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="loans-6" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1636" y="547" width="255" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="call" value="&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Кол-центр банка&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #48607D;&quot;&gt;200 операторов&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF0F7;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="48" y="663" width="307" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="call-1" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="357" y="664" width="255" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="call-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="612" y="663" width="255" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="call-2-app" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Система кол-центра&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Регистрация обращения&lt;br&gt;по звонку клиента&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EBF3FF;strokeColor=none;strokeWidth=1;fontColor=#174B98;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="call-2" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="call-3" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="868" y="663" width="255" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="call-4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1124" y="663" width="255" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="call-4-app" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Система кол-центра&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Передача обращения в АБС&lt;br&gt;для определения ставки&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EBF3FF;strokeColor=none;strokeWidth=1;fontColor=#174B98;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="call-4" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="call-5" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1380" y="663" width="255" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="call-6" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1636" y="663" width="255" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="partner" value="&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Партнёрский кол-центр&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #48607D;&quot;&gt;100 операторов&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF0F7;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="48" y="771" width="307" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="partner-1" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="356" y="771" width="255" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="partner-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="612" y="771" width="255" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="partner-2-app" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Система партнёра&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Звонки по готовым&lt;br&gt;скриптам банка&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EBF3FF;strokeColor=none;strokeWidth=1;fontColor=#174B98;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="partner-2" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="partner-3" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="868" y="771" width="255" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="partner-4" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1124" y="771" width="255" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="partner-5" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1380" y="771" width="255" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="partner-6" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1636" y="771" width="255" height="107" as="geometry" />
+        </mxCell>
+        <mxCell id="it" value="&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Управление ИТ&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #48607D;&quot;&gt;АБС · 20 сотрудников&lt;br&gt;Интернет-банк · 10 в банке&lt;br&gt;и 10 у подрядчика&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF0F7;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="48" y="879" width="307" height="141" as="geometry" />
+        </mxCell>
+        <mxCell id="it-1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="356" y="879" width="255" height="141" as="geometry" />
+        </mxCell>
+        <mxCell id="it-1-support" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;АБС&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Клиентское приложение&lt;br&gt;для отделений&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E2F6F1;strokeColor=none;strokeWidth=1;fontColor=#006C66;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="it-1" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="129" as="geometry" />
+        </mxCell>
+        <mxCell id="it-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="612" y="879" width="255" height="141" as="geometry" />
+        </mxCell>
+        <mxCell id="it-2-support" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Система кол-центра&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Сопровождает подрядчик.&lt;br&gt;Команда АБС помогает&lt;br&gt;с доработками.&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E2F6F1;strokeColor=none;strokeWidth=1;fontColor=#006C66;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="it-2" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="129" as="geometry" />
+        </mxCell>
+        <mxCell id="it-3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="868" y="879" width="255" height="141" as="geometry" />
+        </mxCell>
+        <mxCell id="it-3-support" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;АБС и СМС-шлюз&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;ИТ поддерживает шлюз&lt;br&gt;с телеком-оператором&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E2F6F1;strokeColor=none;strokeWidth=1;fontColor=#006C66;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="it-3" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="129" as="geometry" />
+        </mxCell>
+        <mxCell id="it-4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1124" y="879" width="255" height="141" as="geometry" />
+        </mxCell>
+        <mxCell id="it-4-support" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;АБС&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Депозитный раздел&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E2F6F1;strokeColor=none;strokeWidth=1;fontColor=#006C66;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="it-4" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="129" as="geometry" />
+        </mxCell>
+        <mxCell id="it-5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1380" y="879" width="255" height="141" as="geometry" />
+        </mxCell>
+        <mxCell id="it-5-support" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;АБС&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Кредитный раздел&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E2F6F1;strokeColor=none;strokeWidth=1;fontColor=#006C66;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="it-5" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="129" as="geometry" />
+        </mxCell>
+        <mxCell id="it-6" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FBFD;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1636" y="879" width="255" height="141" as="geometry" />
+        </mxCell>
+        <mxCell id="it-6-support" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;АБС&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #142F50;&quot;&gt;Хранение документов&lt;/span&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E2F6F1;strokeColor=none;strokeWidth=1;fontColor=#006C66;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="it-6" vertex="1">
+          <mxGeometry x="6" y="6" width="243" height="129" as="geometry" />
+        </mxCell>
+        <mxCell id="transformation" value="&lt;b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Команда цифровой&lt;br&gt;трансформации&lt;br&gt;розничного бизнеса&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 16px; color: #48607D;&quot;&gt;10 сотрудников&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF0F7;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=14;spacingRight=14;" parent="1" vertex="1">
+          <mxGeometry x="48" y="1021" width="307" height="99" as="geometry" />
+        </mxCell>
+        <mxCell id="transformation-1" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="356" y="1021" width="255" height="99" as="geometry" />
+        </mxCell>
+        <mxCell id="transformation-2" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="612" y="1021" width="255" height="99" as="geometry" />
+        </mxCell>
+        <mxCell id="transformation-3" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="868" y="1021" width="255" height="99" as="geometry" />
+        </mxCell>
+        <mxCell id="transformation-4" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1124" y="1021" width="255" height="99" as="geometry" />
+        </mxCell>
+        <mxCell id="transformation-5" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1380" y="1021" width="255" height="99" as="geometry" />
+        </mxCell>
+        <mxCell id="transformation-6" value="—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;fontColor=#8A9CAF;fontSize=20;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1636" y="1021" width="255" height="99" as="geometry" />
+        </mxCell>
+        <mxCell id="channels" value="Возможности онлайн-каналов" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontColor=#112D52;fontSize=22;fontFamily=Arial;fontStyle=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="48" y="1143" width="1300" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="d8" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1D54C0;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="48" y="1188" width="6" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="site" value="&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Сайт банка&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 17px; color: #48607D;&quot;&gt;Публикует маркетинговую информацию.&lt;br&gt;Подать заявку на депозит нельзя.&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="70" y="1188" width="470" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="d9" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1D54C0;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="570" y="1188" width="6" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="online-bank" value="&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Интернет-банк&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 17px; color: #48607D;&quot;&gt;Клиенты проводят платежи и открывают текущие счета.&lt;br&gt;Интернет-банк обращается напрямую к базе данных АБС.&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="592" y="1188" width="674" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="d10" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D98A2F;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="1280" y="1188" width="6" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="constraint" value="&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Депозиты и накопительные счета&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size: 17px; color: #48607D;&quot;&gt;Открыть их можно только в отделении. Сотрудники&lt;br&gt;согласуют депозитную ставку вручную.&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;strokeWidth=1;fontColor=#142F50;fontSize=17;fontFamily=Arial;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;" parent="1" vertex="1">
+          <mxGeometry x="1302" y="1188" width="590" height="86" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
